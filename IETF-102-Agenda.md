@@ -11,3 +11,5 @@
 * Time: Wednesday, July 18, 2018, noon EDT / 16:00 UTC
 * On Site: Square Dorchester room on the 3rd floor
 * Remote: https://isoc.zoom.us/my/danyork
+
+# [Slides](https://docs.google.com/presentation/d/1AgfatnOnKICLRcf9ct9ZzWKpG_68R-mw0DXgu84wHvM/edit)
