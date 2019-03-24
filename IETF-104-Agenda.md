@@ -1,0 +1,16 @@
+We have a 20-minute session on how to standardize Web Packaging as a whole in [DISPATCH](https://datatracker.ietf.org/meeting/104/materials/agenda-104-dispatch-02) Monday 9-11am in [Congress Hall 3](https://datatracker.ietf.org/meeting/104/floor-plan?room=congress-hall-3). 
+
+We have a 10-minute session on Signed Exchanges in [HTTPBIS](https://datatracker.ietf.org/meeting/104/materials/agenda-104-httpbis-01) Thursday 13:50-15:50 in [Congress Hall 3](https://datatracker.ietf.org/meeting/104/floor-plan?room=congress-hall-3).
+
+----
+
+We have 2 hours in a dedicated [side meeting](https://trac.ietf.org/trac/ietf/meeting/wiki/104sidemeetings#Room:AthensBarcelonaWednesday) Wednesday 15:00-17:00 in [Athens/Barcelona](https://datatracker.ietf.org/meeting/104/floor-plan?room=athens-barcelona).
+
+I propose to spend the first hour . The second hour we can use to start work on a BOF for IETF105 Montreal, assuming DISPATCH points in that direction.
+
+## Agenda for the first hour of the side meeting
+
+1. 10 minutes: Jeffrey Yasskin presents the state of the Web Packaging specifications, the Chromium implementation, support for people creating signed exchanges, and the people who are actually publishing signed exchanges.
+1. ?? minutes: How are you hoping to use Web Packaging?
+1. ?? minutes: How do you feel about the security tradeoffs?
+1. ?? minutes: How do you feel about other design decisions?
