@@ -1,6 +1,6 @@
-We have a 20-minute session on how to standardize Web Packaging as a whole in [DISPATCH](https://datatracker.ietf.org/meeting/104/materials/agenda-104-dispatch-02) Monday 9-11am in [Congress Hall 3](https://datatracker.ietf.org/meeting/104/floor-plan?room=congress-hall-3). 
+We have a 20-minute session on how to standardize Web Packaging as a whole in [DISPATCH](https://datatracker.ietf.org/meeting/104/materials/agenda-104-dispatch-02) Monday 9-11am in [Congress Hall 3](https://datatracker.ietf.org/meeting/104/floor-plan?room=congress-hall-3). [Slides](https://docs.google.com/presentation/d/1Vd_wDW7ytkKsoASgguKHV-FpNNlJX64V7pSFfyMKq3U/edit)
 
-We have a 10-minute session on Signed Exchanges in [HTTPBIS](https://datatracker.ietf.org/meeting/104/materials/agenda-104-httpbis-01) Thursday 13:50-15:50 in [Congress Hall 3](https://datatracker.ietf.org/meeting/104/floor-plan?room=congress-hall-3). Since this happens *after* our side meeting, I'll try to present anything interesting that comes out of the side meeting.
+We have a 10-minute session on Signed Exchanges in [HTTPBIS](https://datatracker.ietf.org/meeting/104/materials/agenda-104-httpbis-01) Thursday 13:50-15:50 in [Congress Hall 3](https://datatracker.ietf.org/meeting/104/floor-plan?room=congress-hall-3). Since this happens *after* our side meeting, I'll try to present anything interesting that comes out of the side meeting. [Draft slides](https://docs.google.com/presentation/d/1yeKwls-rnEB3-pikOtJnbmC_ZngEfwGqrBmwST6-Vmc/edit)
 
 ----
 
