@@ -11,6 +11,6 @@ I propose to spend the first hour discussing the state of Web Packaging and the 
 ## Agenda for the first hour of the side meeting
 
 1. 10 minutes: Jeffrey Yasskin presents the state of the Web Packaging specifications, the Chromium implementation, support for people creating signed exchanges, and the people who are actually publishing signed exchanges.
-1. ?? minutes: How are you hoping to use Web Packaging?
-1. ?? minutes: How do you feel about the security tradeoffs?
-1. ?? minutes: How do you feel about other design decisions?
+1. 20 minutes: Refine the use cases: https://wicg.github.io/webpackage/draft-yasskin-webpackage-use-cases.html
+1. 20 minutes: How should we split up the work between the IETF and W3C/WHATWG?
+1. 10? minutes: How do you feel about the security tradeoffs and other design decisions?
